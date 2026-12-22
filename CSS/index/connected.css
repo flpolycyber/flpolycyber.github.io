@@ -12,7 +12,7 @@
 
 .connected_row {
     display: grid;
-    grid-template-columns: repeat(2, minmax(225px, 30%));
+    grid-template-columns: minmax(225px, 400px);
     grid-template-rows: auto 1fr;
     justify-content: center;
     gap: 10px;

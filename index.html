@@ -21,7 +21,6 @@
 
     <!-- JS -->
     <script type="module" src="/JS/index/leaders.js"></script>
-    <script type="module" src="/JS/index/message_form.js"></script>
 
     <script type="module" src="/JS/SPA/sidebar.js"></script>
 
@@ -68,17 +67,14 @@
             <h3>A student-led community dedicated to <br> learning offensive and defensive cybersecurity.</h3>
             <div class="title_container">
                 <a class="title_button" href="#about_us"> About Us </a>
-                <a class="title_button" href="/calendar.html"> Meeting Times </a>
-                <a class="title_button" href="#leaders"> Our Team </a>
-                <a class="title_button" href="/projects.html"> Projects </a>
-                <a class="title_button" href="/blue_team.html"> Defensive Team </a>
-                <a class="title_button" href="/CCDC.html"> CCDC Competitions </a>
-                <a class="title_button" href="/red_team.html"> Offensive Team </a>
-                <a class="title_button" href="/CIF.html"> CIF Competitions </a>
+                <a class="title_button" href="#meetings"> Meetings </a>
+                <!--<a class="title_button" href="/calendar.html"> Calendar </a>-->
+                <a class="title_button" href="#team"> Our Team </a>
+                <a class="title_button" href="/how-to-join.html" target="_blank"> How to Join </a>
             </div>
         </div>
     </div>
-    <div class="about-content">
+    <div class="about-content" id="about_us">
         <div class="about-container">
             <div class="navbar">
                 <h1>About Us</h1>
@@ -91,7 +87,7 @@
             <div>
                 content
             </div>
-            <div class="footer">
+            <div class="footer" id="meetings">
                 <h2>Meeting Information</h2> Meetings are held in     
                 <pop-up title="IST-1028 Location">
                     <a slot="button" class="about_click"> IST-1028: click to view</a>
@@ -101,14 +97,14 @@
                 <br>
                 <div></div>
                 <list-cards>
-                    <data src="/assets/meetings/Solaris-General-Team.webp" name="General Team Meetings" time="Mondays @ 5:30pm" color="var(--purple)">
+                    <data src="/assets/meetings/Solaris-General-Team.webp" name="General Team Meetings" time="Mondays @ 5:00pm" color="var(--purple)">
                         Join our general meetings to hang out and connect with fellow students! 
                         We offer the latest club updates and hands-on cybersecurity workshops to level up your skills.  
                     </data>
-                    <data src="/assets/meetings/Solaris-Blue-Team.webp" name="Blue Team Meetings" time="Wednesdays @ 5:30pm" color="var(--cyan)">
+                    <data src="/assets/meetings/Solaris-Blue-Team.webp" name="Blue Team Meetings" time="Every other Wednesday @ 5:00pm" color="var(--cyan)">
                         Level up your defensive skills through competitions. 
                         Learn about protecting against attacks, detecting malicious activity and responding to incidents.    </data>
-                    <data src="/assets/meetings/Solaris-Red-Team.webp" name="Red Team Meetings" time="Fridays @ 5:30pm" color="var(--red)">
+                    <data src="/assets/meetings/Solaris-Red-Team.webp" name="Red Team Meetings" time="Every other Wednesday @ 5:00pm" color="var(--red)">
                         Learn the art of "ethical" hacking. 
                         Master reverse engineering, exploit development, and vulnerability scanning through CTF competitions and real systems.
                     </data>
@@ -132,30 +128,6 @@
             <h1>Stay Connected</h1>
         </div>
         <div class="connected_row ">
-            <form class="contact_us" id="form_contact">
-                <div class="fuchsia-texthover">
-                    <h2> Contact Us </h2>
-                </div>
-                <div class="fuchsia-texthover">
-                    <label for="contact_name">
-                        <h3> Name </h3>
-                    </label>
-                    <input class="connect_input" id="contact_name" type="text" placeholder="Name" title="Name" name="Name" autocomplete="name" required>
-                </div>
-                <div class="fuchsia-texthover">
-                    <label for="contact_email">
-                        <h3> Email </h3>
-                    </label>
-                    <input class="connect_input" id="contact_email" type="email" placeholder="youremail@cyber.com" title="Email" name="Email" autocomplete="email" required>
-                </div>
-                <div class="fuchsia-texthover">
-                    <label for="contact_message">
-                        <h3> Message </h3>
-                    </label>
-                </div>
-                <textarea class="connect_input" id="contact_message" rows="4" cols="120" placeholder="Message..." title="Message" name="Message" required></textarea>
-                <button id="form_contact_button" type="submit" value="Send" class="retro_button connect_input" title="Send">Send</button>
-            </form>
             <!-- https://pixelartvillage.com/ used to convert PNGs to pixel art-->
             <div class="how_to_join_container">
                 <div class="fuchsia-texthover">
@@ -201,7 +173,7 @@
 
 
     <!-- leaders div is dynamlly injected-->
-    <div class="leader_header">
+    <div class="leader_header" id="team">
         <h1>Meet our Team</h1>
         <div id="leaders" class="leader_container">
             <canvas id="packetCanvas"></canvas>
@@ -226,22 +198,19 @@
             </div>
             <ul class="ul-nav">
                 <li class="li-nav glitch hover_bounce">
-                    <a href="mission.html" class="nav-link">Mission</a>
+                    <a href="#about_us" class="nav-link">About Us</a>
                 </li>
                 <li class="li-nav glitch hover_bounce">
-                    <a href="blog.html" class="nav-link">Blog</a>
+                    <a href="#meetings" class="nav-link">Meetings</a>
                 </li>
-                <li class="li-nav glitch hover_bounce">
+                <!---<li class="li-nav glitch hover_bounce">
                     <a href="calendar.html" class="nav-link">Calendar</a>
+                </li>-->
+                <li class="li-nav glitch hover_bounce">
+                    <a href="#team" class="nav-link">Our Team</a>
                 </li>
                 <li class="li-nav glitch hover_bounce">
-                    <a href="events.html" class="nav-link">Events</a>
-                </li>
-                <li class="li-nav glitch hover_bounce">
-                    <a href="wiki.html" class="nav-link">Wiki</a>
-                </li>
-                <li class="li-nav glitch hover_bounce">
-                    <a href="social-media.html" class="nav-link">Social Media</a>
+                    <a href="/how-to-join.html" class="nav-link">How to Join</a>
                 </li>
             </ul>
         </div>
